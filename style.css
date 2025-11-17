@@ -1,0 +1,75 @@
+h1 {
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 90px;
+    font-weight: 400;
+    font-style: normal;
+    background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 35%, rgba(0, 212, 255, 1) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 5px 5px;
+    text-decoration: underline;
+
+
+}
+
+#first::first-letter {
+    color: blue;
+    font-size: xx-large;
+    font-style: oblique;
+
+
+}
+
+#first::first-line {
+    font-variant: small-caps;
+
+}
+
+#second::first-letter {
+    color: blue;
+    font-size: xx-large;
+    font-style: oblique;
+
+
+}
+
+#second::first-line {
+    font-variant: small-caps;
+}
+
+#para {
+    font-size: x-large;
+}
+
+#third::first-letter {
+    color: blue;
+    font-size: xx-large;
+    font-style: oblique;
+}
+
+#third::first-line {
+    text-transform: uppercase;
+}
+
+#fourth::first-letter {
+    color: blue;
+    font-size: xx-large;
+    font-style: oblique;
+}
+
+#fourth::first-line {
+    text-transform: lowercase;
+}
+
+#fifth::first-letter {
+    color: blue;
+    font-size: xx-large;
+    font-style: oblique;
+}
+
+#fifth::first-line {
+    font-variant: inherit;
+}
